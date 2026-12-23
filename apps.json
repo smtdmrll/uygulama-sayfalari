@@ -1,0 +1,300 @@
+{
+ "king-tabela": {
+  "name": "King Tabela",
+  "tr": {
+   "tagline": "Dört kişilik King için skor tablosu.",
+   "privacy": [
+    [
+     "Özet",
+     [
+      "King Tabela kişisel verilerini toplamaz, bir sunucuya göndermez, satmaz ve paylaşmaz. Hesap, reklam, analiz ve izleme aracı yoktur."
+     ]
+    ],
+    [
+     "Veriler nerede durur?",
+     [
+      "Girdiğin oyuncu adları, partiler, puanlar ve ayarlar yalnız cihazında saklanır. King Tabela iCloud eşitlemesi kullanmaz. Telefonunun kendi yedeğini açtıysan bu veriler Apple'ın yedekleme hizmetinde, senin hesabında durabilir; o yedeklere biz erişemeyiz."
+     ]
+    ],
+    [
+     "Kilit ekranında canlı skor",
+     [
+      "Bu özellik açıksa süren partideki oyuncu adları ve puanlar kilit ekranında ve Dynamic Island'da görünür. Canlı skor cihazda üretilir, bir sunucudan geçmez. Uygulamanın Ayarlar sayfasından kapatabilirsin."
+     ]
+    ],
+    [
+     "Paylaşma",
+     [
+      "Tabelayı paylaştığında uygulama bir resim oluşturur ve iOS paylaşım sayfasını açar. Resim yalnız senin seçtiğin uygulamaya ya da kişiye gider. Resimde oyuncu adları görünür."
+     ]
+    ],
+    [
+     "Saklama ve silme",
+     [
+      "Veriler sen silene kadar cihazında kalır. Partileri ve oyuncuları uygulamadan silebilirsin. Uygulamayı silmek King Tabela'nın cihazdaki tüm verilerini siler."
+     ]
+    ],
+    [
+     "Çocuklar",
+     [
+      "Uygulama çocuklara yönelik değildir ama yaş sınırı gerektiren bir içerik de barındırmaz. Hiç kimseden, çocuklar dahil, veri toplamayız. Yasanın gerektirdiği bölgelerde yaş aralığını Apple'ın sistemi üzerinden bir kez sorarız; cevap kullanılmaz ve saklanmaz."
+     ]
+    ]
+   ],
+   "support": [
+    [
+     "Sık sorulanlar",
+     [
+      "Yanlış girdiğim bir oyunu nasıl düzeltirim? Tabelada o satıra dokun, sayıları düzelt ve kaydet. Bütün tabela yeniden hesaplanır.",
+      "Bir ceza neden kapalı görünüyor? O ceza iki kez oynanmıştır ya da söyleyenin ceza hakkı bitmiştir.",
+      "Kilit ekranında skor görünmüyor. Uygulamada Ayarlar → Kilit ekranında canlı skor açık olmalı; ayrıca iPhone Ayarları → King Tabela → Canlı Etkinlikler izni gerekir.",
+      "Yeni telefona geçince partilerim gelir mi? iPhone'unu yedekten kurarsan ya da doğrudan aktarırsan gelir. Uygulamanın kendi bulut eşitlemesi yoktur."
+     ]
+    ],
+    [
+     "Hata bildirme",
+     [
+      "Aşağıdaki adrese yaz. iPhone modelini, iOS sürümünü, uygulama sürümünü (Ayarlar'ın en altında) ve ne yaptığını eklersen daha hızlı buluruz."
+     ]
+    ]
+   ],
+   "terms": [
+    [
+     "Ne yapar, ne yapmaz",
+     [
+      "King Tabela bir skor tutma aracıdır. Oyunu oynatmaz, kumar ya da para hesabı içermez. Kurallar masadan masaya değişir; masanızın kuralı farklıysa o geçerlidir. Sonuçları önemsediğin durumlarda kontrol et."
+     ]
+    ]
+   ]
+  },
+  "en": {
+   "tagline": "Score sheet for four-player King.",
+   "privacy": [
+    [
+     "Summary",
+     [
+      "King Tabela does not collect your personal data, send it to a server, sell it or share it. There is no account, advertising, analytics or tracking."
+     ]
+    ],
+    [
+     "Where your data is kept",
+     [
+      "The player names, games, scores and settings you enter are stored only on your device. King Tabela does not use iCloud sync. If you have turned on your phone's own backup, this data may be kept in Apple's backup service under your account; we cannot access those backups."
+     ]
+    ],
+    [
+     "Live score on the Lock Screen",
+     [
+      "If this feature is on, the player names and scores of the current game appear on the Lock Screen and in the Dynamic Island. The live score is produced on the device and does not pass through a server. You can turn it off in the app's Settings."
+     ]
+    ],
+    [
+     "Sharing",
+     [
+      "When you share a score sheet, the app creates an image and opens the iOS share sheet. The image goes only to the app or person you choose. Player names are visible in the image."
+     ]
+    ],
+    [
+     "Retention and deletion",
+     [
+      "Data stays on your device until you delete it. You can delete games and players in the app. Deleting the app removes all of King Tabela's data on the device."
+     ]
+    ],
+    [
+     "Children",
+     [
+      "The app is not directed at children, but it has no age-restricted content either. We collect no data from anyone, including children. Where the law requires it, we ask for your age range once through Apple's system; the answer is not used or stored."
+     ]
+    ]
+   ],
+   "support": [
+    [
+     "Common questions",
+     [
+      "How do I fix a deal I entered wrong? Tap that row on the score sheet, correct the numbers and save. The whole sheet is recalculated.",
+      "Why is a contract unavailable? It has already been played twice, or the caller has no penalty calls left.",
+      "I don't see the score on the Lock Screen. In the app, Settings → Live score on the Lock Screen must be on, and iPhone Settings → King Tabela → Live Activities must be allowed.",
+      "Will my games move to a new phone? Yes, if you restore from a backup or transfer directly. The app has no cloud sync of its own."
+     ]
+    ],
+    [
+     "Report a problem",
+     [
+      "Write to the address below. Your iPhone model, iOS version, app version (at the bottom of Settings) and what you were doing help us find it faster."
+     ]
+    ]
+   ],
+   "terms": [
+    [
+     "What it does and doesn't do",
+     [
+      "King Tabela is a scorekeeping tool. It does not play the game and involves no gambling or money. Rules vary from table to table; if yours are different, your rules apply. Check the results whenever they matter to you."
+     ]
+    ]
+   ]
+  }
+ },
+ "followme": {
+  "name": "FollowMe",
+  "tr": {
+   "tagline": "Cilt bakımı, wellness ve gündelik rutin takibi.",
+   "privacy": [
+    [
+     "Özet",
+     [
+      "FollowMe kişisel verilerini toplamaz, bir sunucuya göndermez, satmaz ve paylaşmaz. Hesap, reklam, analiz ve izleme aracı yoktur."
+     ]
+    ],
+    [
+     "Veriler nerede durur?",
+     [
+      "Eklediğin kalemler, kayıtlar, günlük yazıları, ruh hali puanları, alışveriş listesi ve ayarlar yalnız cihazında saklanır. FollowMe iCloud eşitlemesi kullanmaz. Telefonunun kendi yedeğini açtıysan bu veriler Apple'ın yedekleme hizmetinde, senin hesabında durabilir; o yedeklere biz erişemeyiz."
+     ]
+    ],
+    [
+     "Apple Sağlık",
+     [
+      "Yalnız sen açarsan ve izin verirsen FollowMe, Apple Sağlık'tan su, uyku ve farkındalık (meditasyon) verilerini okur; uygulamada girdiğin su ve meditasyon kayıtlarını Sağlık'a yazar.",
+      "Bu veriler yalnız cihazında, takip listende göstermek için işlenir. Reklam, pazarlama ya da veri madenciliği için kullanılmaz, kimseyle paylaşılmaz ve FollowMe tarafından iCloud'a kaydedilmez. Okunan günlük toplamlar uygulamanın cihazdaki veritabanında da durur, bu yüzden telefonunun kendi yedeğine girebilir.",
+      "İzni istediğin zaman iPhone Ayarları → Sağlık → Veri Erişimi ve Aygıtlar → FollowMe bölümünden kaldırabilirsin."
+     ]
+    ],
+    [
+     "Bildirimler, Siri ve Kestirmeler",
+     [
+      "Hatırlatıcılar cihazında planlanır, bir sunucudan gelmez. Bildirimde kalem adları görünebilir. Sesli komutları Apple'ın Siri'si işler; FollowMe yalnız komutun sonucunu cihazındaki veriye yazar."
+     ]
+    ],
+    [
+     "Saklama ve silme",
+     [
+      "Veriler sen silene kadar cihazında kalır. Her kaydı ve kalemi uygulamadan silebilirsin. Uygulamayı silmek FollowMe'nin cihazdaki tüm verilerini siler. FollowMe'nin Apple Sağlık'a yazdığı kayıtları Sağlık uygulamasından silebilirsin."
+     ]
+    ],
+    [
+     "Yaş",
+     [
+      "FollowMe 13 yaş ve üzeri içindir. Yasanın gerektirdiği bölgelerde yaş aralığını Apple'ın sistemi üzerinden sorarız. Doğum tarihini öğrenmeyiz; yalnız uygun olup olmadığın sonucu cihazında tutulur."
+     ]
+    ]
+   ],
+   "support": [
+    [
+     "Sık sorulanlar",
+     [
+      "Bir ürün neden bu akşamki planda yok? Aynı akşam kullanılması önerilmeyen başka bir ürün vardır ya da aradaki gün sayısı dolmamıştır. Nedeni Plan ekranında ürünün altında yazar.",
+      "Hatırlatıcı gelmiyor. Bölümler → Hatırlatıcılar açık olmalı ve iPhone Ayarları → Bildirimler → FollowMe izni verilmelidir.",
+      "Apple Sağlık'taki su kaydım görünmüyor. Bölümler → Apple Sağlık'ta bağlantı açık olmalı ve su kaleminin birimi ml olmalıdır. Son 7 gün okunur.",
+      "Yeni telefona geçince kayıtlarım gelir mi? iPhone'unu yedekten kurarsan ya da doğrudan aktarırsan gelir. Uygulamanın kendi bulut eşitlemesi yoktur."
+     ]
+    ],
+    [
+     "Hata bildirme",
+     [
+      "Aşağıdaki adrese yaz. iPhone modelini, iOS sürümünü, uygulama sürümünü (Bölümler → Bilgi ve gizlilik) ve ne yaptığını ekle. Sağlık bilgini yazma."
+     ]
+    ],
+    [
+     "Tıbbi sorular",
+     [
+      "Ürün seçimi, cilt sorunu ya da tedavi hakkında soruları cevaplayamayız; bunun için doktoruna ya da dermatoloğuna danış."
+     ]
+    ]
+   ],
+   "terms": [
+    [
+     "Tıbbi tavsiye değildir",
+     [
+      "FollowMe bir takip ve hatırlatma aracıdır. Teşhis koymaz, tedavi önermez ve tıbbi cihaz değildir. Cilt bakımı sıklıkları ve \"aynı akşam olmaz\" kuralları genel bilgilere dayanır ve sana özel değildir. Yeni bir ürüne başlamadan, reçeteli ürünlerde, hamilelikte ve cilt sorunlarında doktoruna ya da dermatoloğuna danış. Tahriş olursa ürünü bırak ve yardım al."
+     ]
+    ],
+    [
+     "Yaş",
+     [
+      "Uygulama 13 yaş ve üzeri içindir."
+     ]
+    ]
+   ]
+  },
+  "en": {
+   "tagline": "Skincare, wellness and everyday routine tracker.",
+   "privacy": [
+    [
+     "Summary",
+     [
+      "FollowMe does not collect your personal data, send it to a server, sell it or share it. There is no account, advertising, analytics or tracking."
+     ]
+    ],
+    [
+     "Where your data is kept",
+     [
+      "The items, entries, journal texts, mood ratings, shopping list and settings you add are stored only on your device. FollowMe does not use iCloud sync. If you have turned on your phone's own backup, this data may be kept in Apple's backup service under your account; we cannot access those backups."
+     ]
+    ],
+    [
+     "Apple Health",
+     [
+      "Only if you turn it on and give permission, FollowMe reads water, sleep and mindfulness data from Apple Health and writes the water and meditation entries you log to Health.",
+      "This data is processed only on your device, to show it in your tracked items. It is not used for advertising, marketing or data mining, is not shared with anyone and is not saved to iCloud by FollowMe. The daily totals it reads are also kept in the app's on-device database, so they may be included in your phone's own backup.",
+      "You can revoke access any time in iPhone Settings → Health → Data Access & Devices → FollowMe."
+     ]
+    ],
+    [
+     "Notifications, Siri and Shortcuts",
+     [
+      "Reminders are scheduled on your device and do not come from a server. Item names may appear in notifications. Voice commands are processed by Apple's Siri; FollowMe only writes the result to the data on your device."
+     ]
+    ],
+    [
+     "Retention and deletion",
+     [
+      "Data stays on your device until you delete it. You can delete any entry or item in the app. Deleting the app removes all of FollowMe's data on the device. Entries FollowMe wrote to Apple Health can be deleted in the Health app."
+     ]
+    ],
+    [
+     "Age",
+     [
+      "FollowMe is for ages 13 and up. Where the law requires it, we ask for your age range through Apple's system. We do not learn your date of birth; only the result (eligible or not) is kept on your device."
+     ]
+    ]
+   ],
+   "support": [
+    [
+     "Common questions",
+     [
+      "Why is a product missing from tonight's plan? Another product that isn't recommended on the same evening is planned, or the minimum gap hasn't passed. The reason is shown under the product on the Plan screen.",
+      "I don't get reminders. Sections → Reminders must be on, and iPhone Settings → Notifications → FollowMe must be allowed.",
+      "My water entry from Apple Health is missing. Sections → Apple Health must be on and the water item's unit must be ml. The last 7 days are read.",
+      "Will my entries move to a new phone? Yes, if you restore from a backup or transfer directly. The app has no cloud sync of its own."
+     ]
+    ],
+    [
+     "Report a problem",
+     [
+      "Write to the address below with your iPhone model, iOS version, app version (Sections → About and privacy) and what you were doing. Please don't include health information."
+     ]
+    ],
+    [
+     "Medical questions",
+     [
+      "We can't answer questions about choosing products, skin problems or treatment; please ask your doctor or dermatologist."
+     ]
+    ]
+   ],
+   "terms": [
+    [
+     "Not medical advice",
+     [
+      "FollowMe is a tracking and reminder tool. It does not diagnose, recommend treatment or act as a medical device. Skincare frequencies and \"not on the same evening\" rules are based on general information and are not personal to you. Talk to your doctor or dermatologist before starting a new product, with prescription products, during pregnancy and for skin problems. If irritation occurs, stop using the product and get help."
+     ]
+    ],
+    [
+     "Age",
+     [
+      "The app is for ages 13 and up."
+     ]
+    ]
+   ]
+  }
+ }
+}
